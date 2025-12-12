@@ -2,9 +2,8 @@ import express from "express";
 import mongoose from "mongoose";
 import cors from "cors";
 import BooksRoute from "./routes/booksRoutes.js";
-import { configDotenv } from "dotenv";
-
-configDotenv.config();
+import dotenv from "dotenv";
+dotenv.config();
 const app = express();
 const PORT = process.env.PORT || 5555;
 const mongoDBURL = process.env.mongoDBURL;
